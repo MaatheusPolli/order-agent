@@ -42,3 +42,6 @@ coverage/
 
 # Rascunho pessoal, nunca versionar
 docs/post-linkedin.md
+
+# Documentação interna: não versionar
+docs/
